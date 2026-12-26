@@ -1,0 +1,3 @@
+{
+  "rewrites": [{ "source": "/resume.pdf", "destination": "/api/resume" }]
+}

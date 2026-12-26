@@ -114,14 +114,14 @@ export default function App() {
               <div><dt>Stack</dt><dd>Java · Spring Boot · AWS EKS · Spring AI · RAG · MCP · LangGraph · PostgreSQL · RabbitMQ · Apache Camel</dd></div>
               <div><dt>Now</dt><dd>Infosys — global payments at scale (Jan 2025–present) · ITC Infotech before that</dd></div>
               <div><dt>Availability</dt><dd>Last working day 25 Feb 2027 · open to FDE travel</dd></div>
-              <div><dt>Contact</dt><dd><a href={`mailto:${personalInfo.email}`}>{personalInfo.email}</a> · <a href={personalInfo.social.linkedin} target="_blank" rel="noreferrer">LinkedIn</a> · <a href={personalInfo.social.github} target="_blank" rel="noreferrer">GitHub</a> · <a href={personalInfo.resumeUrl}>Résumé</a></dd></div>
+              <div><dt>Contact</dt><dd><a href={`mailto:${personalInfo.email}`}>{personalInfo.email}</a> · <a href={personalInfo.social.linkedin} target="_blank" rel="noreferrer">LinkedIn</a> · <a href={personalInfo.social.github} target="_blank" rel="noreferrer">GitHub</a> · <a href={personalInfo.resumeUrl} download="Shivam_Rao_Resume.pdf">Résumé</a></dd></div>
             </dl>
           </div>
         )}
 
         <nav className="bottom-nav" aria-label="Sections">
           <a href="#work">Work</a><a href="#experience">Experience</a><a href="#skills">Skills</a>
-          <a href="#contact">Contact</a><a href={personalInfo.resumeUrl}>Résumé</a><a href={personalInfo.social.github} target="_blank" rel="noreferrer">GitHub ↗</a>
+          <a href="#contact">Contact</a><a href={personalInfo.resumeUrl} download="Shivam_Rao_Resume.pdf">Résumé</a><a href={personalInfo.social.github} target="_blank" rel="noreferrer">GitHub ↗</a>
         </nav>
       </section>
 
@@ -180,7 +180,7 @@ export default function App() {
           <div className="cta">
             <a className="btn primary" href={`mailto:${personalInfo.email}`}>Email me ↗</a>
             <a className="btn" href={personalInfo.social.linkedin} target="_blank" rel="noreferrer">LinkedIn ↗</a>
-            <a className="btn" href={personalInfo.resumeUrl}>Résumé ↓</a>
+            <a className="btn" href={personalInfo.resumeUrl} download="Shivam_Rao_Resume.pdf">Résumé ↓</a>
           </div>
           <small>{personalInfo.email} · {personalInfo.location}</small>
         </section>
