@@ -1,6 +1,6 @@
 # Shivam Rao — Portfolio
 
-Senior Java Backend / Applied AI Engineer. Spring Boot microservices on AWS EKS for Mastercard payments (800 → 1,500 TPS), production AI agents with Spring AI / RAG / MCP, and builder of Doctor Desk and DoctorOps.
+Senior Java Backend / Applied AI Engineer. Spring Boot microservices on AWS EKS for global payments at scale (800 → 1,500 TPS), production AI agents with Spring AI / RAG / MCP, and builder of Doctor Desk and DoctorOps.
 
 - LinkedIn: https://www.linkedin.com/in/shivamrao-java
 - GitHub: https://github.com/Shivam0305-springdev

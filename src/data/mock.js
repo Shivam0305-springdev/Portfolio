@@ -4,7 +4,7 @@ export const personalInfo = {
   name: "SHIVAM RAO",
   title: "Senior Java Backend / Applied AI Engineer",
   tagline: "Spring Boot · AWS EKS · Payments at 1,500 TPS · Spring AI, RAG & MCP Agents · Forward Deployed Ready",
-  bio: `I build backend systems that move money and AI agents that do real work — ~5 years in production. At Infosys I work on Mastercard's global payments network — Spring Boot microservices on AWS EKS scaled from 800 to 1,500 TPS, a zero-downtime Oracle-to-PostgreSQL migration, and production AI agents (Spring AI, RAG, MCP) for CI/CD monitoring and root-cause analysis. Before that, Spring Boot and Flutter development at ITC Infotech. I also build Doctor Desk, a WhatsApp booking product for Indian clinics, and DoctorOps, an infrastructure workbench with a guarded LangChain copilot.`,
+  bio: `I build backend systems that move money and AI agents that do real work — ~5 years in production. At Infosys I work on global payments at scale — Spring Boot microservices on AWS EKS scaled from 800 to 1,500 TPS, a zero-downtime Oracle-to-PostgreSQL migration, and production AI agents (Spring AI, RAG, MCP) for CI/CD monitoring and root-cause analysis. Before that, Spring Boot and Flutter development at ITC Infotech. I also build Doctor Desk, a WhatsApp booking product for Indian clinics, and DoctorOps, an infrastructure workbench with a guarded LangChain copilot.`,
   email: "shivamrao.personal@gmail.com",
   location: "Pune, India · Open to relocation anywhere in India",
   resumeUrl: "/resume.pdf",
@@ -26,7 +26,7 @@ export const experience = [
   {
     id: 1,
     title: "Senior Associate Consultant",
-    company: "Infosys · Mastercard Global Payments | Pune, India",
+    company: "Infosys · Global Payments | Pune, India",
     period: "Jan 2025 – Present",
     description: "Secure real-time payment microservices on AWS EKS, plus production AI agents for engineering automation.",
     achievements: [

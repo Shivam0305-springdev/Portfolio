@@ -2,7 +2,7 @@ import React, { useEffect, useRef } from "react";
 import { projects, skills, experience, personalInfo } from "./data/mock";
 
 const metrics = [
-  { value: "1,500", unit: "TPS", label: "Payments scaled from 800 TPS on Mastercard's network" },
+  { value: "1,500", unit: "TPS", label: "Global payments scaled from 800 TPS" },
   { value: "0", unit: "downtime", label: "Oracle → PostgreSQL production migration" },
   { value: "90%", unit: "less backlog", label: "Jira technical debt cut through automation" },
   { value: "5", unit: "years", label: "Production backend, payments & applied AI" },
@@ -48,7 +48,7 @@ export default function App() {
           <h1 className="reveal">I build backend systems that <em>move money</em> — and AI agents that <em>do real work.</em></h1>
           <p className="lede reveal">
             I'm <strong>Shivam Rao</strong>, a Senior Java Backend / Applied AI Engineer. At Infosys I scale
-            Mastercard payment microservices on AWS EKS — <strong>800 → 1,500 TPS</strong> — and ship production
+            global payments microservices on AWS EKS — <strong>800 → 1,500 TPS</strong> — and ship production
             agents with Spring AI, RAG and MCP. Forward-deployed ready: I embed, build, and leave systems running.
           </p>
           <div className="hero-cta reveal">
