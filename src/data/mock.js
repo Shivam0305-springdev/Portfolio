@@ -69,7 +69,7 @@ export const projects = [
     technologies: ["Java 21", "Spring Boot", "PostgreSQL", "WhatsApp Cloud API", "Python", "LangChain"],
     image: doctorDeskBotImage,
     githubUrl: "https://github.com/Shivam0305-springdev/Doctor-Desk",
-    liveUrl: "https://doctor-desk-pi.vercel.app/"
+    liveUrl: null
   },
   {
     id: 3,
