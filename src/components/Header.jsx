@@ -63,9 +63,9 @@ const Header = () => {
           <a
             href="#hero"
             onClick={(e) => scrollToSection(e, '#hero')}
-            className="text-2xl font-bold text-white hover:text-red-500 transition-colors duration-300"
+            className="text-2xl font-bold text-white hover:text-teal-500 transition-colors duration-300"
           >
-            SR<span className="text-red-500">.</span>
+            SR<span className="text-teal-500">.</span>
           </a>
 
           {/* Desktop Navigation */}
@@ -78,7 +78,7 @@ const Header = () => {
                 className="text-sm font-medium text-gray-300 hover:text-white transition-colors duration-300 relative group"
               >
                 {link.name}
-                <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-red-500 group-hover:w-full transition-all duration-300"></span>
+                <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-teal-500 group-hover:w-full transition-all duration-300"></span>
               </a>
             ))}
           </nav>
@@ -93,7 +93,7 @@ const Header = () => {
                   href={social.url}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-gray-400 hover:text-red-500 transition-colors duration-300"
+                  className="text-gray-400 hover:text-teal-500 transition-colors duration-300"
                   aria-label={social.name}
                 >
                   <Icon size={20} />
@@ -104,7 +104,7 @@ const Header = () => {
 
           {/* Mobile Menu Button */}
           <button
-            className="md:hidden text-white hover:text-red-500 transition-colors duration-300"
+            className="md:hidden text-white hover:text-teal-500 transition-colors duration-300"
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
             aria-label="Toggle menu"
           >
@@ -140,7 +140,7 @@ const Header = () => {
                   href={social.url}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-gray-400 hover:text-red-500 transition-colors duration-300"
+                  className="text-gray-400 hover:text-teal-500 transition-colors duration-300"
                   aria-label={social.name}
                 >
                   <Icon size={20} />

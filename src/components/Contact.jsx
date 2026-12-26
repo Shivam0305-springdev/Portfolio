@@ -57,7 +57,7 @@ const Contact = () => {
     <section id="contact" className="py-24 bg-black relative overflow-hidden">
       {/* Background decoration */}
       <div className="absolute inset-0 opacity-10">
-        <div className="absolute top-20 left-10 w-72 h-72 bg-red-600 rounded-full mix-blend-multiply filter blur-3xl"></div>
+        <div className="absolute top-20 left-10 w-72 h-72 bg-teal-600 rounded-full mix-blend-multiply filter blur-3xl"></div>
         <div className="absolute bottom-20 right-10 w-72 h-72 bg-orange-600 rounded-full mix-blend-multiply filter blur-3xl"></div>
       </div>
 
@@ -65,9 +65,9 @@ const Contact = () => {
         {/* Section Header */}
         <div className="text-center mb-16">
           <h2 className="text-4xl md:text-5xl font-bold text-white mb-4">
-            Get In <span className="text-red-500">Touch</span>
+            Get In <span className="text-teal-500">Touch</span>
           </h2>
-          <div className="w-20 h-1 bg-red-500 mx-auto mb-6"></div>
+          <div className="w-20 h-1 bg-teal-500 mx-auto mb-6"></div>
           <p className="text-gray-400 text-lg max-w-2xl mx-auto">
             Have a project in mind or want to discuss opportunities? Let's connect and build something amazing together!
           </p>
@@ -77,22 +77,22 @@ const Contact = () => {
           {/* Contact Info Cards */}
           <div className="lg:col-span-1 space-y-6">
             {/* Email Card */}
-            <div className="bg-gradient-to-br from-red-600/10 to-orange-600/10 border border-red-500/20 rounded-xl p-6 hover:border-red-500 transition-all duration-300 group">
-              <div className="w-12 h-12 bg-red-600 rounded-lg flex items-center justify-center mb-4 group-hover:scale-110 transition-transform duration-300">
+            <div className="bg-gradient-to-br from-teal-600/10 to-orange-600/10 border border-teal-500/20 rounded-xl p-6 hover:border-teal-500 transition-all duration-300 group">
+              <div className="w-12 h-12 bg-teal-600 rounded-lg flex items-center justify-center mb-4 group-hover:scale-110 transition-transform duration-300">
                 <Mail className="text-white" size={24} />
               </div>
               <h3 className="text-xl font-bold text-white mb-2">Email Me</h3>
               <a 
                 href={`mailto:${personalInfo.email}`} 
-                className="text-gray-400 hover:text-red-500 transition-colors duration-300 break-all"
+                className="text-gray-400 hover:text-teal-500 transition-colors duration-300 break-all"
               >
                 {personalInfo.email}
               </a>
             </div>
 
             {/* Location Card */}
-            <div className="bg-gradient-to-br from-red-600/10 to-orange-600/10 border border-red-500/20 rounded-xl p-6 hover:border-red-500 transition-all duration-300 group">
-              <div className="w-12 h-12 bg-red-600 rounded-lg flex items-center justify-center mb-4 group-hover:scale-110 transition-transform duration-300">
+            <div className="bg-gradient-to-br from-teal-600/10 to-orange-600/10 border border-teal-500/20 rounded-xl p-6 hover:border-teal-500 transition-all duration-300 group">
+              <div className="w-12 h-12 bg-teal-600 rounded-lg flex items-center justify-center mb-4 group-hover:scale-110 transition-transform duration-300">
                 <MapPin className="text-white" size={24} />
               </div>
               <h3 className="text-xl font-bold text-white mb-2">Location</h3>
@@ -125,7 +125,7 @@ const Contact = () => {
                       value={formData.name}
                       onChange={handleChange}
                       required
-                      className="bg-black border-gray-700 text-white placeholder:text-gray-500 focus:border-red-500 h-12"
+                      className="bg-black border-gray-700 text-white placeholder:text-gray-500 focus:border-teal-500 h-12"
                     />
                   </div>
                   <div>
@@ -137,7 +137,7 @@ const Contact = () => {
                       value={formData.email}
                       onChange={handleChange}
                       required
-                      className="bg-black border-gray-700 text-white placeholder:text-gray-500 focus:border-red-500 h-12"
+                      className="bg-black border-gray-700 text-white placeholder:text-gray-500 focus:border-teal-500 h-12"
                     />
                   </div>
                 </div>
@@ -150,7 +150,7 @@ const Contact = () => {
                     value={formData.subject}
                     onChange={handleChange}
                     required
-                    className="bg-black border-gray-700 text-white placeholder:text-gray-500 focus:border-red-500 h-12"
+                    className="bg-black border-gray-700 text-white placeholder:text-gray-500 focus:border-teal-500 h-12"
                   />
                 </div>
                 <div>
@@ -162,13 +162,13 @@ const Contact = () => {
                     onChange={handleChange}
                     required
                     rows={6}
-                    className="bg-black border-gray-700 text-white placeholder:text-gray-500 focus:border-red-500 resize-none"
+                    className="bg-black border-gray-700 text-white placeholder:text-gray-500 focus:border-teal-500 resize-none"
                   />
                 </div>
                 <Button
                   type="submit"
                   disabled={isSubmitting}
-                  className="w-full bg-red-600 hover:bg-red-700 text-white py-6 text-lg font-medium rounded-lg transition-all duration-300 hover:scale-105 disabled:opacity-50 disabled:cursor-not-allowed disabled:hover:scale-100 group shadow-lg shadow-red-900/50"
+                  className="w-full bg-teal-600 hover:bg-teal-700 text-white py-6 text-lg font-medium rounded-lg transition-all duration-300 hover:scale-105 disabled:opacity-50 disabled:cursor-not-allowed disabled:hover:scale-100 group shadow-lg shadow-teal-900/50"
                 >
                   {isSubmitting ? (
                     <span className="flex items-center justify-center">

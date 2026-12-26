@@ -17,7 +17,7 @@ const Footer = () => {
           {/* Made with love */}
           <div className="flex items-center gap-2 text-gray-400 text-sm">
             <span>Built with</span>
-            <Heart className="text-red-500 fill-red-500" size={16} />
+            <Heart className="text-teal-500 fill-teal-500" size={16} />
             <span>using React & Spring Boot</span>
           </div>
         </div>

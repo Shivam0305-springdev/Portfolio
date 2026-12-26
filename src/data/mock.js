@@ -4,7 +4,7 @@ export const personalInfo = {
   name: "SHIVAM RAO",
   title: "Senior Java Backend / Applied AI Engineer",
   tagline: "Spring Boot · AWS EKS · Payments at 1,500 TPS · Spring AI, RAG & MCP Agents · Forward Deployed Ready",
-  bio: `Senior Java Backend / Applied AI Engineer with ~5 years building production systems. At Infosys I work on Mastercard's global payments network — Spring Boot microservices on AWS EKS scaled from 800 to 1,500 TPS, a zero-downtime Oracle-to-PostgreSQL migration, and production AI agents (Spring AI, RAG, MCP) for CI/CD monitoring and root-cause analysis. Before that, Spring Boot and Flutter development at ITC Infotech. I also build Doctor Desk, a WhatsApp booking product for Indian clinics, and DoctorOps, an infrastructure workbench with a guarded LangChain copilot.`,
+  bio: `I build backend systems that move money and AI agents that do real work — ~5 years in production. At Infosys I work on Mastercard's global payments network — Spring Boot microservices on AWS EKS scaled from 800 to 1,500 TPS, a zero-downtime Oracle-to-PostgreSQL migration, and production AI agents (Spring AI, RAG, MCP) for CI/CD monitoring and root-cause analysis. Before that, Spring Boot and Flutter development at ITC Infotech. I also build Doctor Desk, a WhatsApp booking product for Indian clinics, and DoctorOps, an infrastructure workbench with a guarded LangChain copilot.`,
   email: "shivamrao.personal@gmail.com",
   location: "Pune, India · Open to relocation anywhere in India",
   resumeUrl: "/resume.pdf",
@@ -55,7 +55,7 @@ export const experience = [
 export const projects = [
   {
     id: 1,
-    title: "Doctor Desk — Clinic Portal UI",
+    title: "Doctor Desk — Clinic Portal & Landing UI",
     description: "Clinic-facing portal for Doctor Desk: login, appointment management, doctor schedule and slot windows (consult-minutes → derived capacity and expected time), unavailability, human-handoff inbox, patients and settings. React + TypeScript, preserving the product's warm teal design.",
     technologies: ["React", "TypeScript", "TanStack Router", "Tailwind CSS", "shadcn/Radix"],
     image: doctorDeskUiImage,

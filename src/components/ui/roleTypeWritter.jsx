@@ -34,7 +34,7 @@ const RoleTypewriter = () => {
   }, [text, isDeleting, index]);
 
   return (
-    <span className="text-red-500">
+    <span className="text-teal-500">
     {text}
       <span className="animate-pulse">_</span>
     </span>

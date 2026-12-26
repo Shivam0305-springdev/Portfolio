@@ -32,9 +32,9 @@ const About = () => {
         {/* Section Header */}
         <div className="text-center mb-16">
           <h2 className="text-4xl md:text-5xl font-bold text-white mb-4">
-            About <span className="text-red-500">Me</span>
+            About <span className="text-teal-500">Me</span>
           </h2>
-          <div className="w-20 h-1 bg-red-500 mx-auto"></div>
+          <div className="w-20 h-1 bg-teal-500 mx-auto"></div>
         </div>
 
         <div className="grid md:grid-cols-2 gap-12 items-center">
@@ -55,9 +55,9 @@ const About = () => {
               return (
                 <div
                   key={index}
-                  className="bg-black/50 border border-gray-800 rounded-lg p-6 hover:border-red-500 transition-all duration-300 hover:scale-105 group"
+                  className="bg-black/50 border border-gray-800 rounded-lg p-6 hover:border-teal-500 transition-all duration-300 hover:scale-105 group"
                 >
-                  <Icon className="text-red-500 mb-4 group-hover:scale-110 transition-transform duration-300" size={32} />
+                  <Icon className="text-teal-500 mb-4 group-hover:scale-110 transition-transform duration-300" size={32} />
                   <h3 className="text-xl font-bold text-white mb-2">{highlight.title}</h3>
                   <p className="text-sm text-gray-400">{highlight.description}</p>
                 </div>

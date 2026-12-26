@@ -10,9 +10,9 @@ const Projects = () => {
         {/* Section Header */}
         <div className="text-center mb-16">
           <h2 className="text-4xl md:text-5xl font-bold text-white mb-4">
-            Featured <span className="text-red-500">Projects</span>
+            Featured <span className="text-teal-500">Projects</span>
           </h2>
-          <div className="w-20 h-1 bg-red-500 mx-auto mb-6"></div>
+          <div className="w-20 h-1 bg-teal-500 mx-auto mb-6"></div>
           <p className="text-gray-400 text-lg max-w-2xl mx-auto">
             A showcase of my recent work in Spring Boot development and AI integration
           </p>
@@ -23,7 +23,7 @@ const Projects = () => {
           {projects.map((project) => (
             <div
               key={project.id}
-              className="bg-neutral-900 border border-gray-800 rounded-xl overflow-hidden hover:border-red-500 transition-all duration-300 group hover:scale-105"
+              className="bg-neutral-900 border border-gray-800 rounded-xl overflow-hidden hover:border-teal-500 transition-all duration-300 group hover:scale-105"
             >
               {/* Project image */}
               <div className="relative overflow-hidden h-48">
@@ -38,7 +38,7 @@ const Projects = () => {
                       href={project.githubUrl}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="p-3 bg-white rounded-full hover:bg-red-500 transition-colors duration-300"
+                      className="p-3 bg-white rounded-full hover:bg-teal-500 transition-colors duration-300"
                     >
                       <Github size={20} className="text-black" />
                     </a>
@@ -48,7 +48,7 @@ const Projects = () => {
                       href={project.liveUrl}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="p-3 bg-white rounded-full hover:bg-red-500 transition-colors duration-300"
+                      className="p-3 bg-white rounded-full hover:bg-teal-500 transition-colors duration-300"
                     >
                       <ExternalLink size={20} className="text-black" />
                     </a>
@@ -58,7 +58,7 @@ const Projects = () => {
 
               {/* Project content */}
               <div className="p-6">
-                <h3 className="text-xl font-bold text-white mb-3 group-hover:text-red-500 transition-colors duration-300">
+                <h3 className="text-xl font-bold text-white mb-3 group-hover:text-teal-500 transition-colors duration-300">
                   {project.title}
                 </h3>
                 <p className="text-gray-400 text-sm mb-4 leading-relaxed">
