@@ -1,69 +1,53 @@
-// Mock data for portfolio website
+import { doctorDeskUiImage, doctorDeskBotImage, doctorOpsImage } from './projectImages';
 
 export const personalInfo = {
   name: "SHIVAM RAO",
-  title: "Backend Engineer",
-  tagline: "Creating Robust Application's with a touch of AI",
-  bio: `I’m a backend-focused Software Engineer specializing in Java and Spring Boot, with experience building secure, scalable, and high-performance enterprise applications. I’ve worked on real-time payment systems, modernized legacy platforms, and collaborated closely with cross-functional teams to deliver reliable solutions.`,
-  email: "m.shivamrao@gmail.com",
-  location: "Pune, INDIA",
+  title: "Senior Java Backend / Applied AI Engineer",
+  tagline: "Spring Boot · AWS EKS · Payments at 1,500 TPS · Spring AI, RAG & MCP Agents · Forward Deployed Ready",
+  bio: `Senior Java Backend / Applied AI Engineer with ~5 years building production systems. At Infosys I work on Mastercard's global payments network — Spring Boot microservices on AWS EKS scaled from 800 to 1,500 TPS, a zero-downtime Oracle-to-PostgreSQL migration, and production AI agents (Spring AI, RAG, MCP) for CI/CD monitoring and root-cause analysis. Before that, Spring Boot and Flutter development at ITC Infotech. I also build Doctor Desk, a WhatsApp booking product for Indian clinics, and DoctorOps, an infrastructure workbench with a guarded LangChain copilot.`,
+  email: "shivamrao.personal@gmail.com",
+  location: "Pune, India · Open to relocation anywhere in India",
   resumeUrl: "/resume.pdf",
   social: {
     github: "https://github.com/Shivam0305-springdev",
-    linkedin: "https://www.linkedin.com/in/shivamr1/",
+    linkedin: "https://www.linkedin.com/in/shivamrao-java",
     medium: "https://medium.com/@m.shivamrao"
   }
 };
 
 export const skills = [
-  {
-    category: "Backend Development",
-    items: ["Spring Boot", "Java", "REST APIs", "Microservices", "Spring Security", "Spring Data JPA"]
-  },
-  {
-    category: "AI & Machine Learning",
-    items: ["LangChain", "Ollama", "Vector Databases", "RAG Systems", "ML Model Integration", "NLP"]
-  },
-  {
-    category: "Databases",
-    items: ["PostgreSQL", "MongoDB", "Redis", "MySQL"]
-  },
-  {
-    category: "Frontend & Tools",
-    items: ["React", "JavaScript", "Docker", "Kubernetes", "Git", "CI/CD", "Kafka"]
-  }
+  { category: "Backend Development", items: ["Java", "Spring Boot", "Microservices", "REST APIs", "Spring Security / OAuth", "Spring Data JPA", "Apache Camel", "RabbitMQ"] },
+  { category: "Applied AI / Agents", items: ["Spring AI", "LangChain", "LangGraph", "RAG", "MCP Servers", "pgvector", "AI Evals", "Guardrails"] },
+  { category: "Cloud & Data", items: ["AWS EKS", "Docker", "Kubernetes", "PostgreSQL", "Oracle", "MongoDB", "CI/CD"] },
+  { category: "Frontend & Mobile", items: ["React", "TypeScript", "JavaScript", "Flutter", "Tailwind CSS"] }
 ];
 
 export const experience = [
   {
     id: 1,
-    title: "Associate Consultant – Spring Boot Developer",
-    company: "Infosys | Pune, India",
+    title: "Senior Associate Consultant",
+    company: "Infosys · Mastercard Global Payments | Pune, India",
     period: "Jan 2025 – Present",
-    description: "Working on enterprise-grade, real-time payment systems for global financial platforms using Java, Spring Boot, and secure development practices.",
+    description: "Secure real-time payment microservices on AWS EKS, plus production AI agents for engineering automation.",
     achievements: [
-      "Contributing to Mastercard’s real-time and secure payment solutions using Java and Spring Boot.",
-      "Ensuring secure development practices by identifying and addressing vulnerabilities using BlackDuck.",
-      "Collaborating with cross-domain teams for smooth code migration and secure release processes.",
-      "Resolving critical defects to improve system stability and demo readiness.",
-      "Developing AI agents to automate repetitive development tasks and improve productivity.",
-      "Integrating Apache Camel to decouple service-to-MQ interactions and improve system modularity."
+      "Scaled transaction processing from 800 to 1,500 TPS.",
+      "Zero-downtime Oracle-to-PostgreSQL migration.",
+      "Production AI agents with Spring AI, RAG and MCP for CI/CD monitoring, RCA and log analysis.",
+      "Apache Camel decoupling of service-to-MQ interactions; RabbitMQ messaging.",
+      "Reduced Jira technical backlog by 90% through automation."
     ]
   },
   {
     id: 2,
-    title: "Developer – Spring Boot & Flutter",
-    company: "ITC Infotech India Ltd. | Kolkata, India",
+    title: "Spring Boot & Flutter Developer",
+    company: "ITC Infotech | Kolkata, India",
     period: "Oct 2021 – Jan 2025",
-    description: "Delivered modern backend and mobile solutions by transforming legacy systems into scalable APIs and user-focused applications.",
+    description: "Backend microservices and Flutter applications, modernising legacy systems into scalable APIs.",
     achievements: [
-      "Migrated legacy Java Servlet-based systems to modern Spring Boot APIs for better scalability and performance.",
-      "Designed and implemented RESTful APIs to improve backend responsiveness.",
-      "Coordinated with cross-functional teams to ensure smooth project execution and delivery.",
-      "Created technical documentation and conducted knowledge transfer sessions for team enablement.",
-      "Built automated email reporting solutions for stakeholders.",
-      "Developed and maintained Flutter applications, implementing clean UI and push notification features.",
-      "Integrated backend services with frontend applications to optimize data flow and user experience.",
+      "Migrated legacy Java Servlet systems to Spring Boot APIs.",
+      "Designed REST APIs with JWT security and PostgreSQL.",
+      "Built and maintained Flutter apps with push notifications.",
+      "Jenkins/Docker CI/CD and automated reporting for stakeholders."
     ]
   }
 ];
@@ -71,80 +55,35 @@ export const experience = [
 export const projects = [
   {
     id: 1,
-    title: "AI-Powered Code Review Assistant",
-    description: "An intelligent code review system built with Spring Boot that uses AI to analyze code quality, detect bugs, and suggest improvements.",
-    technologies: ["Spring Boot", "OpenAI API", "PostgreSQL", "Redis", "React"],
-    image: "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=800&h=600&fit=crop",
-    githubUrl: "https://github.com/alexmorgan/ai-code-review",
-    liveUrl: "https://code-review-ai.example.com"
+    title: "Doctor Desk — Clinic Portal UI",
+    description: "Clinic-facing portal for Doctor Desk: login, appointment management, doctor schedule and slot windows (consult-minutes → derived capacity and expected time), unavailability, human-handoff inbox, patients and settings. React + TypeScript, preserving the product's warm teal design.",
+    technologies: ["React", "TypeScript", "TanStack Router", "Tailwind CSS", "shadcn/Radix"],
+    image: doctorDeskUiImage,
+    githubUrl: "https://github.com/Shivam0305-springdev/DoctorDesk",
+    liveUrl: "https://doctor-desk-pi.vercel.app/"
   },
   {
     id: 2,
-    title: "Smart Document Processing System",
-    description: "Enterprise document management system with AI-powered text extraction, classification, and intelligent search capabilities.",
-    technologies: ["Spring Boot", "Elasticsearch", "MongoDB", "LangChain", "Docker"],
-    image: "https://images.unsplash.com/photo-1618044733300-9472054094ee?w=800&h=600&fit=crop",
-    githubUrl: "https://github.com/alexmorgan/smart-docs",
-    liveUrl: null
+    title: "Doctor Desk — WhatsApp Booking Bot",
+    description: "Deterministic Spring Boot booking core for Indian clinics on the Meta WhatsApp Business Cloud API: interactive slot booking with fixed capacity rules, atomic seat locking, human handoff, and a separate Python + LangChain AI service in progress. AI for the conversation, fixed rules for the booking.",
+    technologies: ["Java 21", "Spring Boot", "PostgreSQL", "WhatsApp Cloud API", "Python", "LangChain"],
+    image: doctorDeskBotImage,
+    githubUrl: "https://github.com/Shivam0305-springdev/Doctor-Desk",
+    liveUrl: "https://doctor-desk-pi.vercel.app/"
   },
   {
     id: 3,
-    title: "Real-Time Analytics Dashboard",
-    description: "High-performance analytics platform processing millions of events in real-time with Spring Boot and reactive programming.",
-    technologies: ["Spring Boot", "Spring WebFlux", "Redis", "Kafka", "React"],
-    image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&h=600&fit=crop",
-    githubUrl: "https://github.com/alexmorgan/analytics-dashboard",
-    liveUrl: "https://analytics.example.com"
-  },
-  {
-    id: 4,
-    title: "Microservices E-Commerce Platform",
-    description: "Scalable e-commerce backend using Spring Boot microservices architecture with service discovery and load balancing.",
-    technologies: ["Spring Boot", "Spring Cloud", "PostgreSQL", "RabbitMQ", "Kubernetes"],
-    image: "https://images.unsplash.com/photo-1557821552-17105176677c?w=800&h=600&fit=crop",
-    githubUrl: "https://github.com/alexmorgan/ecommerce-microservices",
-    liveUrl: null
-  },
-  {
-    id: 5,
-    title: "AI Chatbot Framework",
-    description: "Reusable chatbot framework with Spring Boot backend supporting multiple AI providers and custom training capabilities.",
-    technologies: ["Spring Boot", "OpenAI", "Vector DB", "WebSocket", "MongoDB"],
-    image: "https://images.unsplash.com/photo-1531746790731-6c087fecd65a?w=800&h=600&fit=crop",
-    githubUrl: "https://github.com/alexmorgan/chatbot-framework",
-    liveUrl: "https://chatbot-demo.example.com"
-  },
-  {
-    id: 6,
-    title: "Secure API Gateway",
-    description: "Enterprise API gateway built with Spring Boot featuring rate limiting, authentication, and real-time monitoring.",
-    technologies: ["Spring Boot", "Spring Security", "Redis", "JWT", "Grafana"],
-    image: "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=800&h=600&fit=crop",
-    githubUrl: "https://github.com/alexmorgan/api-gateway",
+    title: "DoctorOps — Infrastructure Workbench",
+    description: "One dashboard for backend/AWS operations: PostgreSQL, RabbitMQ, Jenkins, MongoDB, RDS and EKS connectors, read-only by default with prod write confirmation, plus a LangChain copilot (local Llama via Ollama or hosted models) with PII redaction, read-only tool allowlists, injection defence and a golden-set eval harness.",
+    technologies: ["Java", "Spring Boot", "Python", "LangChain", "React", "AWS", "Docker"],
+    image: doctorOpsImage,
+    githubUrl: "https://github.com/Shivam0305-springdev/OpsLens",
     liveUrl: null
   }
 ];
 
 export const blogPosts = [
-  {
-    id: 1,
-    title: "Building Scalable Microservices with Spring Boot",
-    excerpt: "Learn best practices for designing and implementing microservices architecture using Spring Boot and Spring Cloud.",
-    date: "2024-01-15",
-    readTime: "8 min read"
-  },
-  {
-    id: 2,
-    title: "Integrating AI into Spring Boot Applications",
-    excerpt: "A comprehensive guide to integrating OpenAI and other AI services into your Spring Boot applications.",
-    date: "2024-02-22",
-    readTime: "10 min read"
-  },
-  {
-    id: 3,
-    title: "Spring Security Best Practices in 2024",
-    excerpt: "Modern security patterns and implementations for Spring Boot applications including JWT and OAuth2.",
-    date: "2024-03-10",
-    readTime: "6 min read"
-  }
+  { id: 1, title: "Building Scalable Microservices with Spring Boot", excerpt: "Best practices for designing and implementing microservices with Spring Boot.", date: "2024-01-15", readTime: "8 min read" },
+  { id: 2, title: "Integrating AI into Spring Boot Applications", excerpt: "Integrating Spring AI, RAG and MCP tools into enterprise Java systems.", date: "2024-02-22", readTime: "10 min read" },
+  { id: 3, title: "Spring Security Best Practices", excerpt: "Modern security patterns with JWT and OAuth2 in Spring Boot.", date: "2024-03-10", readTime: "6 min read" }
 ];

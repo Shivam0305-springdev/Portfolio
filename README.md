@@ -1,40 +1,23 @@
-# Shivam Rao – Portfolio
+# Shivam Rao — Portfolio
 
-![Portfolio Screenshot](./path-to-your-screenshot.png)
+Senior Java Backend / Applied AI Engineer. Spring Boot microservices on AWS EKS for Mastercard payments (800 → 1,500 TPS), production AI agents with Spring AI / RAG / MCP, and builder of Doctor Desk and DoctorOps.
 
-## 💻 About Me
+- LinkedIn: https://www.linkedin.com/in/shivamrao-java
+- GitHub: https://github.com/Shivam0305-springdev
+- Doctor Desk: https://doctor-desk-pi.vercel.app/
 
-Hi, I’m **Shivam Rao**, a Backend-focused Software Engineer exploring **full-stack development** with **React** and **Flutter**, while building intelligent applications using **Spring AI**. This portfolio showcases my **projects, work experience, skills, and contact information** with interactive animations and modern UI effects.
+## Featured projects
 
----
+- **Doctor Desk — Clinic Portal UI** (React/TypeScript): https://github.com/Shivam0305-springdev/DoctorDesk
+- **Doctor Desk — WhatsApp Booking Bot** (Spring Boot + WhatsApp Cloud API, Python/LangChain AI service in progress): https://github.com/Shivam0305-springdev/Doctor-Desk
+- **DoctorOps — Infrastructure Workbench** (Java, Python + LangChain, React; guardrails + evals): https://github.com/Shivam0305-springdev/OpsLens
 
-## 🎯 Website Features
+## Stack
 
-* **Hero Section:**
-  Netflix-style intro animation with a black screen and glowing name reveal.
-  Typewriter effect cycling through **Backend Engineer, React Developer, Flutter Developer**.
+React, Vite, Tailwind CSS, Lucide. Deployed on Vercel.
 
-* **About Me Section:**
-  Highlights my work in **Spring Boot, AI, React, and Flutter** along with my passion for automation and modern technologies.
-
-* **Work Experience Section:**
-  Professional summary of experience at **Infosys** and **ITC Infotech**, including backend and frontend development, AI integrations, and Flutter applications.
-
-* **Projects Section:**
-  Dynamically fetches and displays featured GitHub repositories. Shows project name, description, tech stack, and GitHub link.
-
-* **Interactive UI Effects:**
-  Cursor glow effect, animated background blobs, smooth scrolling, and responsive layout for desktop and mobile.
-
-* **Call-to-Action Buttons:**
-  Download Resume & Contact buttons with hover animations and smooth scroll.
-
----
-
-## 🛠 Technologies Used
-
-* **Frontend:** React, Tailwind CSS, Framer Motion, Lucide React
-* **Backend / Skills:** Java, Spring Boot, Spring AI, Apache Camel, REST APIs
-* **Mobile:** Flutter
-* **Tools:** GitHub API, BlackDuck, Vercel for deployment
-* **Testing:** JUnit, AssertJ
+```bash
+npm install
+npm run dev
+npm run build
+```

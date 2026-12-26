@@ -6,7 +6,7 @@ const About = () => {
   const highlights = [
     {
       icon: Code2,
-      title: '4+ Years',
+      title: '5 Years',
       description: 'Professional Experience'
     },
     {
@@ -44,9 +44,7 @@ const About = () => {
               {personalInfo.bio}
             </p>
             <p className="text-lg text-gray-400 leading-relaxed">
-              Alongside backend development, I’m actively learning frontend technologies like React to become more full-stack oriented, and I have hands-on experience building mobile applications using Flutter. I also have a strong interest in Spring AI, where I enjoy creating intelligent applications and AI-driven agents that automate workflows and enhance developer productivity.
-
-              I’m passionate about clean code, system design, and continuous learning, and I enjoy exploring how modern AI can be integrated into traditional enterprise systems to build smarter and more efficient solutions.
+              My proof is shipped work: payments at 1,500 TPS, a zero-downtime Oracle-to-PostgreSQL migration, Doctor Desk (WhatsApp booking for clinics, with a clinic portal), and DoctorOps (an infra workbench with a guarded LangChain copilot and evals). I build agents the production way — scoped tools, guardrails, evals, and human handoff.
             </p>
           </div>
 

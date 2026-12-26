@@ -1,9 +1,9 @@
 import { useEffect, useState } from 'react';
 
 const roles = [
-  'Backend Engineer',
-  'React Developer',
-  'Flutter Developer',
+  'Senior Java Backend Engineer',
+  'Applied AI Engineer',
+  'Forward Deployed Engineer',
 ];
 
 const RoleTypewriter = () => {

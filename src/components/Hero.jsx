@@ -64,7 +64,7 @@ const Hero = () => {
         <div className="text-center">
           {/* Greeting */}
           <div className="inline-block mb-6 ">
-            <span className="text-red-500 font-medium text-md tracking-wider uppercase">This site is still under developement....</span>
+            <span className="text-red-500 font-medium text-md tracking-wider uppercase">Senior Java Backend / Applied AI Engineer · Open to product & FDE roles</span>
           </div>
 
 
